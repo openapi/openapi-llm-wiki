@@ -117,7 +117,7 @@ The `knowledge/oas/` folder is valuable on its own.
 | Release v1.0.0 | ✅ | https://github.com/openapi/openapi-llm-wiki/releases/tag/v1.0.0 | 2026-09-29 | Built by `release.yml` on tag push |
 | Social preview | ☐ | | | |
 | Context7 | 🟡 | https://context7.com/add-library | 2026-09-29 | `context7.json` added; submit via web form (needs login) |
-| DeepWiki | 🟡 | https://deepwiki.com/openapi/openapi-llm-wiki | 2026-12-29 | Indexing requested, waiting for completion. README badge served by Shields, because DeepWiki blocks the GitHub image proxy |
+| DeepWiki | ✅ | https://deepwiki.com/openapi/openapi-llm-wiki | 2026-12-29 | Indexed. README badge served by Shields, because DeepWiki blocks the GitHub image proxy |
 | GitMCP | ✅ | https://gitmcp.io/openapi/openapi-llm-wiki | 2026-09-29 | Endpoint responds; setup documented in README |
 | Hugging Face dataset | 🟡 | | 2026-09-29 | Card + `huggingface.yml` ready; needs HF org, `HF_TOKEN` secret, `HF_DATASET_REPO` variable (HF user `openapi` is taken by a third party) |
 | APIs.guru | ☐ | | | |
