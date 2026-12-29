@@ -25,7 +25,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Services](https://img.shields.io/badge/services-29-blueviolet)](knowledge/services/)
 [![OpenAPI specs](https://img.shields.io/badge/OAS-29-4f46e5)](knowledge/oas/)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/openapi/openapi-llm-wiki)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0969da)](https://deepwiki.com/openapi/openapi-llm-wiki)
 <br>
 [![Linux Foundation Member](https://img.shields.io/badge/Linux%20Foundation-Silver%20Member-003778?logo=linux-foundation&logoColor=white)](https://www.linuxfoundation.org/about/members)
 </div>

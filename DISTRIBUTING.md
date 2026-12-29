@@ -117,13 +117,13 @@ The `knowledge/oas/` folder is valuable on its own.
 | Release v1.0.0 | ✅ | https://github.com/openapi/openapi-llm-wiki/releases/tag/v1.0.0 | 2026-09-29 | Built by `release.yml` on tag push |
 | Social preview | ☐ | | | |
 | Context7 | 🟡 | https://context7.com/add-library | 2026-09-29 | `context7.json` added; submit via web form (needs login) |
-| DeepWiki | 🟡 | https://deepwiki.com/openapi/openapi-llm-wiki | 2026-09-29 | Badge in README; indexing to verify |
+| DeepWiki | 🟡 | https://deepwiki.com/openapi/openapi-llm-wiki | 2026-12-29 | Indexing requested, waiting for completion. README badge served by Shields, because DeepWiki blocks the GitHub image proxy |
 | GitMCP | ✅ | https://gitmcp.io/openapi/openapi-llm-wiki | 2026-09-29 | Endpoint responds; setup documented in README |
 | Hugging Face dataset | 🟡 | | 2026-09-29 | Card + `huggingface.yml` ready; needs HF org, `HF_TOKEN` secret, `HF_DATASET_REPO` variable (HF user `openapi` is taken by a third party) |
 | APIs.guru | ☐ | | | |
 | awesome-api-italia | ✅ | https://github.com/openapi/awesome-api-italia | 2026-09-29 | "Strumenti e Librerie per Sviluppatori" |
 | Awesome-llms-txt | 🟡 | https://github.com/SecretiveShell/Awesome-llms-txt/pull/193 | 2026-09-29 | PR open |
-| llms-txt-hub (llmstxthub.com) | 🟡 | https://github.com/thedaviddias/llms-txt-hub/pull/1749 | 2026-09-29 | PR open; moved to GitHub Pages URLs for the site-family check, waiting for maintainer to approve workflows |
+| llms-txt-hub (llmstxthub.com) | ✅ | https://github.com/thedaviddias/llms-txt-hub/pull/1749 | 2026-12-26 | PR merged |
 | awesome-context-engineering | 🟡 | https://github.com/yzfly/awesome-context-engineering/pull/69 | 2026-09-29 | PR open |
 | awesome-italia-opensource | 🟡 | https://github.com/italia-opensource/awesome-italia-opensource/pull/218 | 2026-09-29 | PR open |
 | awesome-openapi3 (APIs.guru) | 🟡 | https://github.com/APIs-guru/awesome-openapi3 | 2026-09-29 | `openapi3` topic added; their site regenerates daily from the topic, to verify |
