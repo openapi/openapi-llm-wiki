@@ -122,11 +122,11 @@ The `knowledge/oas/` folder is valuable on its own.
 | Hugging Face dataset | 🟡 | | 2026-09-29 | Card + `huggingface.yml` ready; needs HF org, `HF_TOKEN` secret, `HF_DATASET_REPO` variable (HF user `openapi` is taken by a third party) |
 | APIs.guru | ☐ | | | |
 | awesome-api-italia | ✅ | https://github.com/openapi/awesome-api-italia | 2026-09-29 | "Strumenti e Librerie per Sviluppatori" |
-| Awesome-llms-txt | 🟡 | https://github.com/SecretiveShell/Awesome-llms-txt/pull/193 | 2026-09-29 | PR open |
+| Awesome-llms-txt | ✅ | https://github.com/SecretiveShell/Awesome-llms-txt/pull/193 | 2026-11-30 | PR merged |
 | llms-txt-hub (llmstxthub.com) | ✅ | https://github.com/thedaviddias/llms-txt-hub/pull/1749 | 2026-12-26 | PR merged |
-| awesome-context-engineering | 🟡 | https://github.com/yzfly/awesome-context-engineering/pull/69 | 2026-09-29 | PR open |
-| awesome-italia-opensource | 🟡 | https://github.com/italia-opensource/awesome-italia-opensource/pull/218 | 2026-09-29 | PR open |
-| awesome-openapi3 (APIs.guru) | 🟡 | https://github.com/APIs-guru/awesome-openapi3 | 2026-09-29 | `openapi3` topic added; their site regenerates daily from the topic, to verify |
+| awesome-context-engineering | ❌ | https://github.com/yzfly/awesome-context-engineering/pull/69 | 2026-10-15 | PR closed: considered a vendor-specific catalog. gknowledge was listed instead via [#88](https://github.com/yzfly/awesome-context-engineering/pull/88), merged 2026-10-24 |
+| awesome-italia-opensource | ✅ | https://github.com/italia-opensource/awesome-italia-opensource/pull/218 | 2026-09-29 | PR merged; the list repo has since been archived |
+| awesome-openapi3 (APIs.guru) | 🟡 | https://github.com/APIs-guru/awesome-openapi3 | 2026-12-29 | Blocked: `openapi3` topic is set but the repo is not listed; their scheduled builds are failing and the last docs deploy was 2026-11-12 |
 | Custom GPT | ☐ | | | |
 | Show HN | ☐ | | | |
 
